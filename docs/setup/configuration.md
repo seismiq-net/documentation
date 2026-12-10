@@ -36,7 +36,7 @@ If you want to reboot your sensor open the _INSIGHTS_ panel and hit the _REBOOT_
 
 ## Backend Connection
 
-The sensor connects to the SeismiQ backend using **your account credentials** — the same email address and password you use to log in at [network.quakesaver.net](https://network.quakesaver.net). A separate access token is no longer required.
+The sensor connects to the SeismiQ backend using **your account credentials** — the same email address and password you use to log in at [network.seismiq.net](https://network.seismiq.net). A separate access token is no longer required.
 
 Open the _Network_ settings and unfold the _CONFIGURATION_ menu of the _QuakeSaver Network Connection_ panel. Enter your **email** and **password** in the fields highlighted by the blue rectangle, leave the _PROVIDER_ set to _QuakeSaver Management_, and click _Save Settings_.
 
