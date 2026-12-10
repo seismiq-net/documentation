@@ -1,14 +1,14 @@
 Python Client
 =============
 
-Our open-source [quakesaver-client](https://github.com/seismiq-net/quakesaver-client) allows easy access to **all data** of your entire sensor fleet.
+Our open-source [seismiq-client](https://github.com/seismiq-net/seismiq-client) allows easy access to **all data** of your entire sensor fleet.
 You can query what sensors you have in your database and download the **raw waveform** data as well as the **metadata** straight from the sensor.
 
 The higher level dataproducts such as *Spectral Intensity*, *JMA Intensity*, *Peak Acceleration/Velocity* data and many more can be access with only few lines of python code.
 Queries for these also allow applying rolling `mean`, `max`, `min` aggregators with a configurable window length.
 
 ::: tip
-Checkout the **[documentation](https://seismiq-net.github.io/quakesaver-client/index.html)** for further info.
+Checkout the **[documentation](https://seismiq-net.github.io/seismiq-client/index.html)** for further info.
 :::
 
 ## Example
@@ -21,13 +21,13 @@ This also works with the **demo user** login. If you don't have one, let us know
 
 ```python
 from datetime import datetime, timedelta
-from quakesaver_client import QSClient
-from quakesaver_client.models.measurement import MeasurementQuery
+from seismiq_client import SQCloudClient
+from seismiq_client.models.measurement import MeasurementQuery
 import matplotlib.pyplot as plt
 
 
-# Use your standard login credentials from network.quakesaver.net
-client = QSClient(email="USERNAME", password="SUPERSECRETPASSWORD")
+# Use your standard login credentials from network.seismiq.net
+client = SQCloudClient(email="USERNAME", password="SUPERSECRETPASSWORD")
 
 # A list of sensor IDs that I have access to
 ids = client.get_sensor_ids()

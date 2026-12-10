@@ -26,7 +26,7 @@ The network's SeedLink server can be accessed through the central server. Wavefo
 Go to *Waveforms > Network SeedLink Server* panel for more information. Or connect directly to the SeedLink server:
 
 ```sh
-slinktool -L  seedlink.network.quakesaver.net:18000
+slinktool -L  seedlink.network.seismiq.net:18000
 ```
 
 ## Sensor SeedLink Server

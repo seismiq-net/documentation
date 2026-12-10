@@ -1,7 +1,7 @@
 
 # Server Configuration
 
-Go to your SeismiQ server url <https://network.quakesaver.net>. Use the credentials you were provided with to login.
+Go to your SeismiQ server url <https://network.seismiq.net>. Use the credentials you were provided with to login.
 
 ::: warning You don't have login details?
 Send us an email to <info@seismiq.net>.
@@ -42,7 +42,9 @@ For easy and highly efficient data aggregation of all your sensors' data use the
 from obspy import UTCDateTime
 from obspy.clients.fdsn import Client
 
-client = Client('https://dev.quakesaver.net')
+# Use your account username (shown at https://network.seismiq.net/settings/account,
+# it is not your email address) and your password
+client = Client('https://fdsnws.network.seismiq.net', user='USERNAME', password='PASSWORD')
 
 m = 60.  # seconds
 tmax = UTCDateTime.now()

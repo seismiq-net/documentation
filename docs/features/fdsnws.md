@@ -14,7 +14,7 @@ Filter stations by their location and hit `Download StationXML` to get their met
 
 The FDSNWS endpoint is available at:
 
-<https://fdsnws.network.quakesaver.net/fdsnws/dataselect/1/queryauth>
+<https://fdsnws.network.seismiq.net/fdsnws/dataselect/1/queryauth>
 
 Use your `username` and `password` to authenticate. This service is always enabled for all sensors that you have access to.
 
@@ -38,8 +38,8 @@ SENSOR_UIDS = ["1A28YR3Q"]
 END_TIME = datetime.utcnow()
 START_TIME = END_TIME - timedelta(minutes=10)
 
-QS_AUTH_ENDPOINT = "https://api.network.quakesaver.net/api/v1/user/get_token"
-JWT_DATASELECT_ENDPOINT = "https://fdsnws.network.quakesaver.net/fdsnws/dataselect/1/queryauth_jwt_by_id"
+QS_AUTH_ENDPOINT = "https://api.network.seismiq.net/api/v1/user/get_token"
+JWT_DATASELECT_ENDPOINT = "https://fdsnws.network.seismiq.net/fdsnws/dataselect/1/queryauth_jwt_by_id"
 
 print(f"authenticating at {QS_AUTH_ENDPOINT}")
 response = requests.post(url=QS_AUTH_ENDPOINT, data=f"username={EMAIL}&password={PASSWORD}",
